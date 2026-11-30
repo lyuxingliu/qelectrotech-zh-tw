@@ -1,0 +1,10 @@
+<qet-directory>
+    <names>
+        <name lang="cs">Schéma</name>
+        <name lang="de">Schaltplan-Symbole</name>
+        <name lang="en">Schematic</name>
+        <name lang="fr">Schematic</name>
+        <name lang="zh">電路原理圖</name>
+        <name lang="zh_TW">電路原理圖</name>
+    </names>
+</qet-directory>

@@ -1,0 +1,15 @@
+<qet-directory>
+    <names>
+        <name lang="cs">Transformátory proudu</name>
+        <name lang="de">Stromwandler</name>
+        <name lang="el">Μετασχηματιστές Έντασης</name>
+        <name lang="en">Current transformers</name>
+        <name lang="fr">Transformateurs de courant</name>
+        <name lang="it">Trasformatori di corrente</name>
+        <name lang="nl">Current transformator</name>
+        <name lang="pl">Przekładniki</name>
+        <name lang="ru">Трансформаторы тока</name>
+        <name lang="zh">比流器 (CT)</name>
+        <name lang="zh_TW">比流器 (CT)</name>
+    </names>
+</qet-directory>

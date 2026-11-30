@@ -1,0 +1,15 @@
+<qet-directory>
+    <names>
+        <name lang="cs">Časové spínače</name>
+        <name lang="de">Zeitschalter</name>
+        <name lang="el">Χρονοδιακόπτες</name>
+        <name lang="en">Timers</name>
+        <name lang="es">Temporizadores</name>
+        <name lang="fr">Minuteries</name>
+        <name lang="it">Temporizzatori</name>
+        <name lang="pl">Przekaźniki czasowe</name>
+        <name lang="ru">Таймеры</name>
+        <name lang="zh">計時器（時間繼電器）</name>
+        <name lang="zh_TW">計時器（時間繼電器）</name>
+    </names>
+</qet-directory>

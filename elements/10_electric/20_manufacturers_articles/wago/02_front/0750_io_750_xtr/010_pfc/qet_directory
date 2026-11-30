@@ -1,0 +1,16 @@
+<qet-directory>
+    <names>
+        <name lang="cs">PLC - Kontrolér PFC</name>
+        <name lang="da">SPS - Controller PFC</name>
+        <name lang="de">SPS - Controller PFC</name>
+        <name lang="el">SPS - Controller PFC</name>
+        <name lang="en">SPS - Controller PFC</name>
+        <name lang="fr">SPS - Controller PFC</name>
+        <name lang="it">SPS - Controller PFC</name>
+        <name lang="nl">SPS - Controller PFC</name>
+        <name lang="pl">SPS - Controller PFC</name>
+        <name lang="ru">SPS - Controller PFC</name>
+        <name lang="zh">PLC - PFC 控制器</name>
+        <name lang="zh_TW">PLC - PFC 控制器</name>
+    </names>
+</qet-directory>

@@ -1,0 +1,14 @@
+<qet-directory>
+    <names>
+        <name lang="cs">Zásuvkové kontakty</name>
+        <name lang="de">Steckkontakte</name>
+        <name lang="en">Connector pins</name>
+        <name lang="fr">Contacts de fiche</name>
+        <name lang="it">Contatti</name>
+        <name lang="nl">Steekcontacten</name>
+        <name lang="pl">Złącza wtykowe</name>
+        <name lang="ru">Контакты разъемов</name>
+        <name lang="zh">連接器插針</name>
+        <name lang="zh_TW">連接器插針</name>
+    </names>
+</qet-directory>

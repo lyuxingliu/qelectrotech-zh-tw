@@ -1,0 +1,8 @@
+<qet-directory>
+    <names>
+        <name lang="cs">Třífázové hlídací relé</name>
+        <name lang="en">Three-phase network control relay</name>
+        <name lang="zh">三相電源監控繼電器（欠相/逆相保護）</name>
+        <name lang="zh_TW">三相電源監控繼電器（欠相/逆相保護）</name>
+    </names>
+</qet-directory>

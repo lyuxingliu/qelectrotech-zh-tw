@@ -1,0 +1,13 @@
+<qet-directory>
+    <names>
+        <name lang="cs">Rodiče</name>
+        <name lang="de">Eltern</name>
+        <name lang="en">Parents</name>
+        <name lang="fr">Parents</name>
+        <name lang="it">Genitore</name>
+        <name lang="nl">Ouders</name>
+        <name lang="pl">Nadrzędne</name>
+        <name lang="zh">主元件（母符號）</name>
+        <name lang="zh_TW">主元件（母符號）</name>
+    </names>
+</qet-directory>

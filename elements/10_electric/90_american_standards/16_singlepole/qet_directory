@@ -1,0 +1,17 @@
+<qet-directory>
+    <names>
+        <name lang="cs">Jednopólové</name>
+        <name lang="da">Enkel leder</name>
+        <name lang="de">Einpolig</name>
+        <name lang="el">Μονογραμμικό</name>
+        <name lang="en">Single pole</name>
+        <name lang="fr">Unifilaire</name>
+        <name lang="it">Unifilare</name>
+        <name lang="ja">単線</name>
+        <name lang="nl">Enkel polig</name>
+        <name lang="pl">Schematy jednoliniowe</name>
+        <name lang="ru">Однополюсные</name>
+        <name lang="zh">單極型</name>
+        <name lang="zh_TW">單極型</name>
+    </names>
+</qet-directory>

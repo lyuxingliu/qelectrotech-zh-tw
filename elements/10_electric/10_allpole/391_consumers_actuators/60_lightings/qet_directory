@@ -1,0 +1,16 @@
+<qet-directory>
+    <names>
+        <name lang="cs">Osvětlení</name>
+        <name lang="de">Beleuchtungen</name>
+        <name lang="el">Φωτιστικά</name>
+        <name lang="en">Lightings</name>
+        <name lang="es">Luces</name>
+        <name lang="fr">Eclairages</name>
+        <name lang="it">Illuminazione</name>
+        <name lang="nl">Lampen</name>
+        <name lang="pl">Źródła światła</name>
+        <name lang="ru">Источники света</name>
+        <name lang="zh">照明設備</name>
+        <name lang="zh_TW">照明設備</name>
+    </names>
+</qet-directory>

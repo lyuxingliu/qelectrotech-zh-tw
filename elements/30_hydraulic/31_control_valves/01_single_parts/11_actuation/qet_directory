@@ -1,0 +1,14 @@
+<qet-directory>
+    <names>
+        <name lang="cs">Způsob řízení</name>
+        <name lang="de">Betätigung</name>
+        <name lang="en">Actuation</name>
+        <name lang="es">Tipo de comando</name>
+        <name lang="fr">Mode de commande</name>
+        <name lang="it">Tipo di comando</name>
+        <name lang="nl">Bedienings elementen</name>
+        <name lang="pl">Sterowanie</name>
+        <name lang="zh">驅動操作方式</name>
+        <name lang="zh_TW">驅動操作方式</name>
+    </names>
+</qet-directory>

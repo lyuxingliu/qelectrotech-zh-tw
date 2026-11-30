@@ -1,0 +1,17 @@
+<qet-directory>
+    <names>
+        <name lang="ar">حسّاسات فوق صوتيّة</name>
+        <name lang="cs">Ultrazvukové snímače</name>
+        <name lang="de">Sensoren Ultraschall</name>
+        <name lang="el">Αισθητήρες υπερήχων</name>
+        <name lang="en">Sensors ultrasonic</name>
+        <name lang="es">Sensor ultrasónico</name>
+        <name lang="fr">Capteurs ultrasons</name>
+        <name lang="it">Sensori ultrasonici</name>
+        <name lang="nl">Ultrasoon</name>
+        <name lang="pl">Czujniki ultradźwiękowe</name>
+        <name lang="ru">Ультразвуковые датчики</name>
+        <name lang="zh">超音波感測器</name>
+        <name lang="zh_TW">超音波感測器</name>
+    </names>
+</qet-directory>

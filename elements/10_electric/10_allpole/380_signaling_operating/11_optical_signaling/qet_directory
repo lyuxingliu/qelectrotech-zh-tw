@@ -1,0 +1,15 @@
+<qet-directory>
+    <names>
+        <name lang="cs">Světelná signalizace</name>
+        <name lang="de">Optische Meldeeinrichtungen</name>
+        <name lang="el">Συσκευές οπτικής σήμανσης</name>
+        <name lang="en">Optical signaling devices</name>
+        <name lang="es">Dispositivos de señalamiento óptico</name>
+        <name lang="fr">Signalements optiques</name>
+        <name lang="it">Segnalazione ottica</name>
+        <name lang="pl">Wskaźniki świetlne</name>
+        <name lang="ru">Оптическая сигнализация</name>
+        <name lang="zh">光學信號裝置（指示燈/警示燈）</name>
+        <name lang="zh_TW">光學信號裝置（指示燈/警示燈）</name>
+    </names>
+</qet-directory>

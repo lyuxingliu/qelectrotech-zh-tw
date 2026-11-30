@@ -1,0 +1,17 @@
+<qet-directory>
+    <names>
+        <name lang="cs">Měniče a převodníky</name>
+        <name lang="de">Umformer und Umrichter</name>
+        <name lang="el">Μετατροπείς και αντιστροφείς</name>
+        <name lang="en">Converters and inverters</name>
+        <name lang="es">Convertidores e inversores</name>
+        <name lang="fr">Convertisseurs et variateurs</name>
+        <name lang="it">Convertitori e inverter</name>
+        <name lang="ja">変換器とインバータ</name>
+        <name lang="nl">Omvormers en omkeerders</name>
+        <name lang="pl">Przetworniki i przekształtniki</name>
+        <name lang="ru">Преобразователи</name>
+        <name lang="zh">轉換器與變頻器/逆變器</name>
+        <name lang="zh_TW">轉換器與變頻器/逆變器</name>
+    </names>
+</qet-directory>

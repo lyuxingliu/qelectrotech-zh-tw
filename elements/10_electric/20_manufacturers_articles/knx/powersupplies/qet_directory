@@ -1,0 +1,14 @@
+<qet-directory>
+    <names>
+        <name lang="cs">Napájecí zdroje</name>
+        <name lang="de">Versorgungen</name>
+        <name lang="en">Power supplies</name>
+        <name lang="fr">Alimentations</name>
+        <name lang="it">Alimentatori</name>
+        <name lang="nl">Voedingen</name>
+        <name lang="nl_BE">Voedingen</name>
+        <name lang="ru">Источники питания</name>
+        <name lang="zh">電源供應器</name>
+        <name lang="zh_TW">電源供應器</name>
+    </names>
+</qet-directory>

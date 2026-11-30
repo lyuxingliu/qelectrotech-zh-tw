@@ -1,0 +1,17 @@
+<qet-directory>
+    <names>
+        <name lang="ar">حسّاسات سعوية</name>
+        <name lang="cs">Kapacitní snímače</name>
+        <name lang="de">Sensoren kapazitiv</name>
+        <name lang="el">Χωρητικοί αισθητήρες</name>
+        <name lang="en">Sensors capacitive</name>
+        <name lang="es">Sensores capacitivos</name>
+        <name lang="fr">Capteurs capacitifs</name>
+        <name lang="it">Sensori capacitivi</name>
+        <name lang="nl">Sensoren Capacitief</name>
+        <name lang="pl">Czujniki pojemnościowe</name>
+        <name lang="ru">Емкостные датчики</name>
+        <name lang="zh">電容式近接感測器</name>
+        <name lang="zh_TW">電容式近接感測器</name>
+    </names>
+</qet-directory>
